@@ -65,8 +65,6 @@ CASKS=(
   google-chrome
   slack
   discord
-  kakaotalk
-  notion
 )
 
 for app in "${CASKS[@]}"; do
